@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+faiss-cpu
+sentence-transformers
+
+# LLM (choose ONE)
+google-generativeai
+# openai
